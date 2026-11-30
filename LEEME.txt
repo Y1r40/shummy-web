@@ -1,0 +1,65 @@
+SHUMMY WEB — VERSIÓN CON TUS 10 FOTOGRAFÍAS
+
+CÓMO ABRIR LA PÁGINA
+1. Descomprime el archivo ZIP.
+2. Entra a la carpeta "Shummy_Web".
+3. Abre "index.html" con Chrome, Edge o Firefox.
+4. Pulsa "Abrir mi regalo".
+5. Desplázate por Inicio, Fotos, Mensaje y Música. El reproductor permanece fijo abajo.
+
+QUÉ INCLUYE
+- La imagen de Mob con el ramo.
+- Tus 10 fotografías en la galería.
+- Las cuatro canciones: Amigos, Cómplices, La Diferencia y Cámara de Faltas.
+- Reproductor con reproducir/pausar, canción anterior/siguiente y volumen.
+- Animación de pétalos.
+
+PARA CAMBIAR EL TEXTO
+1. Haz clic derecho en "index.html".
+2. Elige "Abrir con" y selecciona Bloc de notas o Notepad++.
+3. Busca el texto que quieres cambiar (por ejemplo, "Bienvenida, Shummy").
+4. Reemplaza solo las palabras entre las etiquetas; no borres las etiquetas <h2>, <p>, etc.
+5. Guarda con Ctrl + S y vuelve a cargar la página en el navegador.
+
+Ejemplo:
+Antes:
+<p class="hero-phrase">Cada recuerdo contigo merece ser guardado.</p>
+Después:
+<p class="hero-phrase">Mi lugar favorito siempre será a tu lado.</p>
+
+PARA CAMBIAR EL MENSAJE
+En "index.html", busca la sección con id="mensaje". Cambia el contenido de los párrafos dentro de:
+<article class="letter-card">
+Puedes modificar el saludo, los párrafos y la firma, pero conserva las etiquetas <p> y </article>.
+
+PARA AGREGAR MÁS FOTOGRAFÍAS
+1. Copia la nueva foto dentro de "img/recuerdos".
+2. Ponle un nombre sencillo, por ejemplo: recuerdo-11.jpg.
+3. Abre "index.html" y busca <div class="photo-grid">.
+4. Dentro de esa sección, copia este bloque y pégalo antes de </div> que cierra photo-grid:
+
+<figure class="photo-slot">
+  <img src="img/recuerdos/recuerdo-11.jpg" alt="Otro recuerdo nuestro" loading="lazy">
+  <figcaption>Escribe aquí un pequeño título</figcaption>
+</figure>
+
+5. Cambia el nombre del archivo y el texto del título según la foto.
+6. Guarda y actualiza la página.
+
+IMPORTANTE: el nombre escrito en src debe coincidir exactamente con el nombre del archivo. Si la foto es PNG, usa .png; si es JPG, usa .jpg.
+
+PARA CAMBIAR LOS TÍTULOS DE LAS FOTOS
+En cada bloque <figure>, cambia únicamente el texto que aparece dentro de <figcaption>.
+
+PARA CAMBIAR LAS CANCIONES
+Las canciones están dentro de la carpeta "audio". Para añadir una pista también hay que actualizar la lista "tracks" y los botones de la playlist en "index.html" y "js/app.js". Si quieres, puedo hacerlo por ti cuando me pases nuevas canciones.
+
+RECOMENDACIONES
+- Antes de editar, haz una copia de seguridad de la carpeta.
+- No muevas ni cambies los nombres de las carpetas css, js, img y audio.
+- Si la página no muestra una foto, revisa que el nombre y la extensión coincidan.
+- La música no empieza sola: pulsa reproducir. Esto es una restricción habitual de los navegadores.
+- La página está hecha como una sola página con apartados; al desplazarte, la música no se reinicia.
+
+REPRODUCTOR COMPACTO
+El reproductor ahora es pequeño y fijo en la parte inferior, con portada, canción, controles, barra de progreso y volumen desplegable. No ocupa mucho espacio mientras navegas por los apartados.

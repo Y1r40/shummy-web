@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faedf2">
+  <title>Para Shummy ♡</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="petal-field" aria-hidden="true"></div>
+  <section class="welcome-screen" id="welcome">
+    <div class="welcome-card">
+      <p class="eyebrow">UN PEQUEÑO REGALO PARA TI</p>
+      <div class="flower-mark">✿</div>
+      <h1>Tengo algo para ti...</h1>
+      <p class="welcome-name">Shummy ♡</p>
+      <p class="intro-copy">Preparé un pequeño lugar lleno de recuerdos, detalles y mucho cariño.</p>
+      <button class="primary-button" id="openGift">Abrir mi regalo <span>♡</span></button>
+      <p class="tiny-note">Una sorpresa hecha especialmente para ti.</p>
+    </div>
+  </section>
+  <main class="site-content hidden" id="siteContent">
+    <header class="topbar">
+      <a class="brand" href="#inicio">♡ Shummy</a>
+      <nav aria-label="Navegación principal">
+        <a href="#fotos">Fotos</a><a href="#mensaje">Mensaje</a><a href="#carta-sorpresa">Carta</a><a href="#musica">Música</a>
+      </nav>
+    </header>
+    <section class="hero section-anchor" id="inicio">
+      <p class="eyebrow">UN LUGAR HECHO PARA TI</p>
+      <h2>Bienvenida, <em>Shummy</em></h2>
+      <p class="hero-phrase">Cada recuerdo contigo merece ser guardado.</p>
+      <figure class="anime-frame"><img src="img/mob-ramo.jpg" alt="Shigeo Kageyama sosteniendo un ramo de flores"></figure>
+      <p class="hero-caption">Como este ramo, este pequeño espacio está lleno de detalles elegidos para ti.</p>
+      <a class="primary-button link-button" href="#fotos">Ver nuestros recuerdos ♡</a>
+    </section>
+    <section class="content-section section-anchor" id="fotos">
+      <p class="eyebrow">NUESTRA HISTORIA EN FOTOGRAFÍAS</p><h2>Fotos <em>nuestras</em></h2>
+      <p class="section-lead">Pequeños momentos que quiero guardar contigo.</p>
+      <div class="photo-grid">
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-01.jpg" alt="Recuerdo 1 de nuestra historia" loading="lazy"><figcaption>Un momento espontáneo ♡</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-02.jpg" alt="Recuerdo 2 de nuestra historia" loading="lazy"><figcaption>Una salida juntos</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-03.jpg" alt="Recuerdo 3 de nuestra historia" loading="lazy"><figcaption>Una noche para recordar</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-04.jpg" alt="Recuerdo 4 de nuestra historia" loading="lazy"><figcaption>Un recuerdo especial</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-05.jpg" alt="Recuerdo 5 de nuestra historia" loading="lazy"><figcaption>Un día diferente</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-06.jpg" alt="Recuerdo 6 de nuestra historia" loading="lazy"><figcaption>Abrazos que se quedan</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-07.jpg" alt="Recuerdo 7 de nuestra historia" loading="lazy"><figcaption>Caminando juntos</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-08.jpg" alt="Recuerdo 8 de nuestra historia" loading="lazy"><figcaption>Antes de conocernos</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-09.jpg" alt="Recuerdo 9 de nuestra historia" loading="lazy"><figcaption>Pequeños recuerdos de infancia</figcaption></figure>
+        <figure class="photo-slot"><img src="img/recuerdos/recuerdo-10.jpg" alt="Recuerdo 10 de nuestra historia" loading="lazy"><figcaption>Una foto para guardar</figcaption></figure>
+      </div>
+      <p class="edit-tip">Diez recuerdos guardados en un solo lugar. ♡</p>
+    </section>
+    <section class="content-section section-anchor" id="mensaje">
+      <p class="eyebrow">UNAS PALABRAS PARA TI</p><h2>Para <em>Shummy</em></h2>
+      <article class="letter-card">
+        <div class="letter-flower">✿</div><h3>Mi querida Shummy:</h3>
+        <p>Quiero que este pequeño espacio te recuerde lo especial que eres para mí. Cada fotografía, cada canción y cada detalle tienen un lugar porque forman parte de algo que valoro mucho: nuestra historia.</p>
+        <p>Gracias por cada momento, por las sonrisas y por todos esos recuerdos que todavía nos quedan por crear.</p>
+        <p class="letter-sign">Con cariño, para ti ♡</p>
+      </article>
+      <p class="edit-tip">Este mensaje es provisional; luego podemos reemplazarlo por tus propias palabras.</p>
+    </section>
+    <section class="content-section section-anchor" id="carta-sorpresa">
+      <p class="eyebrow">UN DETALLE ESCONDIDO PARA TI</p><h2>Una pequeña <em>sorpresa</em></h2>
+      <p class="section-lead">Hay algo que quiero que descubras...</p>
+      <div class="envelope-container">
+        <button class="envelope" id="openLetter" aria-label="Abrir carta sorpresa" aria-expanded="false">
+          <span class="envelope-heart">♡</span><span class="envelope-text">Para Shummy</span><span class="envelope-hint">Toca para abrir</span>
+        </button>
+        <article class="hidden surprise-letter" id="letterReveal">
+          <div class="letter-flower">✿</div><h3>Un pequeño secreto...</h3>
+          <p>Si pudiera guardar un momento en un frasco, elegiría uno de esos momentos en los que simplemente estoy contigo.</p>
+          <p>No necesito grandes ocasiones para recordar lo especial que eres.</p>
+          <p class="letter-sign">Siempre con cariño ♡</p>
+        </article>
+      </div>
+    </section>
+    <section class="content-section music-section section-anchor" id="musica">
+      <p class="eyebrow">CANCIONES QUE QUIERO COMPARTIR CONTIGO</p><h2>Nuestra <em>música</em></h2>
+      <p class="section-lead">Cuatro canciones para acompañar este pequeño regalo.</p>
+      <div class="playlist-card">
+        <div class="record">♫</div>
+        <div class="playlist-list" id="playlistList">
+          <button class="track-choice active" data-track="0"><span>01</span><strong>Amigos</strong><small>04:05</small></button>
+          <button class="track-choice" data-track="1"><span>02</span><strong>Cómplices</strong><small>03:26</small></button>
+          <button class="track-choice" data-track="2"><span>03</span><strong>La Diferencia</strong><small>03:51</small></button>
+          <button class="track-choice" data-track="3"><span>04</span><strong>Cámara de Faltas</strong><small>03:43</small></button>
+        </div>
+      </div>
+    </section>
+    <section class="content-section final-surprise" id="sorpresa-final">
+      <p class="eyebrow">ANTES DE QUE TE VAYAS...</p><h2>Un último <em>detalle</em></h2>
+      <p class="section-lead">Todavía tengo algo más para ti.</p>
+      <button class="primary-button" id="revealFinal">Descubrir sorpresa ♡</button>
+      <div class="hidden final-message" id="finalMessage">
+        <div class="final-heart">♡</div><h3>Gracias por existir, Shummy.</h3>
+        <p>Este pequeño rincón fue creado pensando en ti. Espero que cada detalle te recuerde lo mucho que significas.</p>
+        <span>Con mucho cariño ♡</span>
+      </div>
+    </section>
+    <footer>Hecho especialmente para Shummy ♡</footer>
+  </main>
+  <aside class="music-player mini-player" aria-label="Reproductor de música">
+    <div class="mini-cover" aria-hidden="true">♫</div>
+    <div class="track-info"><strong id="trackTitle">Amigos</strong><span id="trackStatus">Pulsa «Abrir mi regalo» para escuchar</span></div>
+    <div class="mini-controls">
+      <button id="previousTrack" class="skip-button" aria-label="Canción anterior">⏮</button>
+      <button id="playPause" class="player-button" aria-label="Reproducir o pausar">▶</button>
+      <button id="nextTrack" class="skip-button" aria-label="Siguiente canción">⏭</button>
+    </div>
+    <button id="toggleVolume" class="volume-toggle" aria-label="Mostrar control de volumen">♫</button>
+    <div class="mini-volume" id="miniVolume"><input id="volume" type="range" min="0" max="1" step="0.05" value="0.15" aria-label="Volumen"></div>
+    <audio id="backgroundMusic" preload="metadata"></audio>
+    <div class="mini-progress"><span id="progressFill"></span></div>
+  </aside>
+  <script src="js/app.js"></script>
+</body>
+</html>

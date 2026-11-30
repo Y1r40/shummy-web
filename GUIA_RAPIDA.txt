@@ -1,0 +1,22 @@
+GUÍA RÁPIDA PARA PERSONALIZAR SHUMMY WEB
+
+CAMBIAR UNA FRASE
+Abre index.html con Notepad++ o Bloc de notas. Busca la frase exacta con Ctrl + F y reemplázala. Ejemplo:
+<p class="hero-phrase">Cada recuerdo contigo merece ser guardado.</p>
+Puedes cambiar solo el texto que está entre > y <.
+
+CAMBIAR LA CARTA
+Busca id="mensaje". Los textos están en párrafos <p>...</p>. Reemplaza las palabras, pero deja las etiquetas.
+
+AGREGAR UNA FOTO
+1) Copia el archivo a img/recuerdos/.
+2) Abre index.html y busca <div class="photo-grid">.
+3) Añade dentro de esa cuadrícula:
+<figure class="photo-slot">
+  <img src="img/recuerdos/recuerdo-11.jpg" alt="Descripción de la foto" loading="lazy">
+  <figcaption>Tu texto aquí</figcaption>
+</figure>
+4) Asegúrate de que recuerdo-11.jpg sea exactamente el nombre del archivo.
+5) Guarda y recarga la página.
+
+No elimines las etiquetas HTML ni cambies la ubicación de las carpetas. Haz una copia de seguridad antes de editar.
